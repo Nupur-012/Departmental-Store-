@@ -1,0 +1,15 @@
+[RESOURCES]
+Salesman 3
+Salesman 2
+Salesman 1
+[VARIABLES]
+Aisle or Counter?.NumberOut False
+Customer.NumberOut
+Counter2.NumberOut
+Counter1.NumberOut
+Counter2.NumberIn
+Counter1.NumberIn
+Exit.NumberOut
+Aisle or Counter?.NumberOut True
+Counter 3.NumberIn
+Counter 3.NumberOut

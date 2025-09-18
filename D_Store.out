@@ -1,0 +1,716 @@
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 1 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 9342.632 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             64.292     (Insuf)    16.178     148.39        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           15.612     (Insuf)    .00000     130.54        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          140.60     (Insuf)    24.133     613.83        150    
+Entity 1.TotalTime                          220.51     (Insuf)    65.850     730.63        150    
+Counter2.Queue.WaitingTime                  14.914     (Insuf)    .00000     120.84         52    
+Counter1.Queue.WaitingTime                  10.551     (Insuf)    .00000     130.54         26    
+Counter 3.Queue.WaitingTime                 17.944     (Insuf)    .00000     113.95         72    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                3.5403     (Insuf)    .00000     9.0000     .00000    
+Salesman 3.NumberBusy                       .44120     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .44120     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .38961     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .38961     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .20143     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .20143     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .08301     (Insuf)    .00000     2.0000     .00000    
+Counter1.Queue.NumberInQueue                .02936     (Insuf)    .00000     1.0000     .00000    
+Counter 3.Queue.NumberInQueue               .13829     (Insuf)    .00000     2.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       268  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     72.000    
+Salesman 3.ScheduledUtilization             .44120    
+Salesman 2.NumberSeized                     52.000    
+Salesman 2.ScheduledUtilization             .38961    
+Salesman 1.NumberSeized                     26.000    
+Salesman 1.ScheduledUtilization             .20143    
+System.NumberOut                            150.00    
+
+Beginning replication 2 of 10
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 2 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 9271.004 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             60.790     (Insuf)    7.0406     140.80        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           21.050     (Insuf)    .00000     207.03        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          159.27     (Insuf)    3.0792     645.07        150    
+Entity 1.TotalTime                          241.11     (Insuf)    42.654     741.11        150    
+Counter2.Queue.WaitingTime                  30.994     (Insuf)    .00000     207.03         60    
+Counter1.Queue.WaitingTime                  12.807     (Insuf)    .00000     152.88         26    
+Counter 3.Queue.WaitingTime                 15.076     (Insuf)    .00000     110.51         64    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                3.9011     (Insuf)    .00000     8.0000     .00000    
+Salesman 3.NumberBusy                       .40550     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .40550     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .39639     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .39639     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .18167     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .18167     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .20059     (Insuf)    .00000     3.0000     .00000    
+Counter1.Queue.NumberInQueue                .03592     (Insuf)    .00000     2.0000     .00000    
+Counter 3.Queue.NumberInQueue               .10408     (Insuf)    .00000     3.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       310  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     64.000    
+Salesman 3.ScheduledUtilization             .40550    
+Salesman 2.NumberSeized                     60.000    
+Salesman 2.ScheduledUtilization             .39639    
+Salesman 1.NumberSeized                     26.000    
+Salesman 1.ScheduledUtilization             .18167    
+System.NumberOut                            150.00    
+
+Beginning replication 3 of 10
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 3 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 10168.32 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             63.900     (Insuf)    17.199     152.44        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           12.383     (Insuf)    .00000     121.40        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          138.83     (Insuf)    25.115     559.35        150    
+Entity 1.TotalTime                          215.11     (Insuf)    75.934     636.10        150    
+Counter2.Queue.WaitingTime                  16.231     (Insuf)    .00000     89.473         60    
+Counter1.Queue.WaitingTime                  5.9989     (Insuf)    .00000     50.481         39    
+Counter 3.Queue.WaitingTime                 12.739     (Insuf)    .00000     121.40         51    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                3.1733     (Insuf)    .00000     8.0000     .00000    
+Salesman 3.NumberBusy                       .32036     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .32036     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .37216     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .37216     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .25012     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .25012     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .09578     (Insuf)    .00000     2.0000     .00000    
+Counter1.Queue.NumberInQueue                .02301     (Insuf)    .00000     2.0000     .00000    
+Counter 3.Queue.NumberInQueue               .06389     (Insuf)    .00000     2.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       268  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     51.000    
+Salesman 3.ScheduledUtilization             .32036    
+Salesman 2.NumberSeized                     60.000    
+Salesman 2.ScheduledUtilization             .37216    
+Salesman 1.NumberSeized                     39.000    
+Salesman 1.ScheduledUtilization             .25012    
+System.NumberOut                            150.00    
+
+Beginning replication 4 of 10
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 4 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 9464.8981 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             59.959     (Insuf)    .00000     122.33        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           16.042     (Insuf)    .00000     162.67        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          150.51     (Insuf)    21.961     529.61        150    
+Entity 1.TotalTime                          226.51     (Insuf)    66.562     688.04        150    
+Counter2.Queue.WaitingTime                  16.994     (Insuf)    .00000     162.67         57    
+Counter1.Queue.WaitingTime                  5.8610     (Insuf)    .00000     61.357         33    
+Counter 3.Queue.WaitingTime                 20.739     (Insuf)    .00000     109.08         60    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                3.5897     (Insuf)    .00000     9.0000     .00000    
+Salesman 3.NumberBusy                       .38604     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .38604     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .35019     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .35019     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .21400     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .21400     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .10234     (Insuf)    .00000     2.0000     .00000    
+Counter1.Queue.NumberInQueue                .02043     (Insuf)    .00000     1.0000     .00000    
+Counter 3.Queue.NumberInQueue               .13147     (Insuf)    .00000     3.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       292  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     60.000    
+Salesman 3.ScheduledUtilization             .38604    
+Salesman 2.NumberSeized                     57.000    
+Salesman 2.ScheduledUtilization             .35019    
+Salesman 1.NumberSeized                     33.000    
+Salesman 1.ScheduledUtilization             .21400    
+System.NumberOut                            150.00    
+
+Beginning replication 5 of 10
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 5 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 9879.4781 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             63.996     (Insuf)    2.2697     128.25        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           16.970     (Insuf)    .00000     160.72        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          166.94     (Insuf)    25.632     528.40        150    
+Entity 1.TotalTime                          247.91     (Insuf)    82.831     609.33        150    
+Counter2.Queue.WaitingTime                  17.008     (Insuf)    .00000     120.26         60    
+Counter1.Queue.WaitingTime                  14.716     (Insuf)    .00000     160.72         43    
+Counter 3.Queue.WaitingTime                 18.983     (Insuf)    .00000     159.96         47    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                3.7641     (Insuf)    .00000     8.0000     .00000    
+Salesman 3.NumberBusy                       .30293     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .30293     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .37066     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .37066     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .29807     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .29807     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .10330     (Insuf)    .00000     2.0000     .00000    
+Counter1.Queue.NumberInQueue                .06405     (Insuf)    .00000     2.0000     .00000    
+Counter 3.Queue.NumberInQueue               .09031     (Insuf)    .00000     3.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       319  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     47.000    
+Salesman 3.ScheduledUtilization             .30293    
+Salesman 2.NumberSeized                     60.000    
+Salesman 2.ScheduledUtilization             .37066    
+Salesman 1.NumberSeized                     43.000    
+Salesman 1.ScheduledUtilization             .29807    
+System.NumberOut                            150.00    
+
+Beginning replication 6 of 10
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 6 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 8662.6653 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             61.134     (Insuf)    .00000     129.58        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           15.080     (Insuf)    .00000     123.75        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          148.69     (Insuf)    24.864     502.66        150    
+Entity 1.TotalTime                          224.91     (Insuf)    40.924     624.21        150    
+Counter2.Queue.WaitingTime                  13.694     (Insuf)    .00000     90.784         49    
+Counter1.Queue.WaitingTime                  10.640     (Insuf)    .00000     118.00         34    
+Counter 3.Queue.WaitingTime                 18.346     (Insuf)    .00000     123.75         67    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                3.8945     (Insuf)    .00000     8.0000     .00000    
+Salesman 3.NumberBusy                       .44596     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .44596     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .31218     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .31218     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .30044     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .30044     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .07747     (Insuf)    .00000     2.0000     .00000    
+Counter1.Queue.NumberInQueue                .04176     (Insuf)    .00000     2.0000     .00000    
+Counter 3.Queue.NumberInQueue               .14190     (Insuf)    .00000     3.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       281  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     67.000    
+Salesman 3.ScheduledUtilization             .44596    
+Salesman 2.NumberSeized                     49.000    
+Salesman 2.ScheduledUtilization             .31218    
+Salesman 1.NumberSeized                     34.000    
+Salesman 1.ScheduledUtilization             .30044    
+System.NumberOut                            150.00    
+
+Beginning replication 7 of 10
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 7 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 9472.2547 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             64.476     (Insuf)    .00000     122.81        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           17.834     (Insuf)    .00000     237.44        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          168.83     (Insuf)    7.9544     680.21        150    
+Entity 1.TotalTime                          251.14     (Insuf)    51.245     750.67        150    
+Counter2.Queue.WaitingTime                  11.853     (Insuf)    .00000     97.984         48    
+Counter1.Queue.WaitingTime                  11.428     (Insuf)    .00000     105.82         34    
+Counter 3.Queue.WaitingTime                 25.258     (Insuf)    .00000     237.44         68    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                3.9770     (Insuf)    .00000     9.0000     .00000    
+Salesman 3.NumberBusy                       .46222     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .46222     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .31788     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .31788     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .24093     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .24093     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .06007     (Insuf)    .00000     2.0000     .00000    
+Counter1.Queue.NumberInQueue                .04102     (Insuf)    .00000     2.0000     .00000    
+Counter 3.Queue.NumberInQueue               .18133     (Insuf)    .00000     3.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       310  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     68.000    
+Salesman 3.ScheduledUtilization             .46222    
+Salesman 2.NumberSeized                     48.000    
+Salesman 2.ScheduledUtilization             .31788    
+Salesman 1.NumberSeized                     34.000    
+Salesman 1.ScheduledUtilization             .24093    
+System.NumberOut                            150.00    
+
+Beginning replication 8 of 10
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 8 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 9275.6392 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             67.185     (Insuf)    5.2231     132.94        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           24.412     (Insuf)    .00000     231.38        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          170.30     (Insuf)    33.211     1018.7        150    
+Entity 1.TotalTime                          261.90     (Insuf)    68.904     1056.6        150    
+Counter2.Queue.WaitingTime                  41.219     (Insuf)    .00000     231.38         56    
+Counter1.Queue.WaitingTime                  15.783     (Insuf)    .00000     109.47         37    
+Counter 3.Queue.WaitingTime                 13.500     (Insuf)    .00000     103.35         57    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                4.2354     (Insuf)    .00000     10.000     .00000    
+Salesman 3.NumberBusy                       .41278     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .41278     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .41169     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .41169     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .26200     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .26200     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .24886     (Insuf)    .00000     4.0000     .00000    
+Counter1.Queue.NumberInQueue                .06296     (Insuf)    .00000     2.0000     .00000    
+Counter 3.Queue.NumberInQueue               .08296     (Insuf)    .00000     2.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       310  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     57.000    
+Salesman 3.ScheduledUtilization             .41278    
+Salesman 2.NumberSeized                     56.000    
+Salesman 2.ScheduledUtilization             .41169    
+Salesman 1.NumberSeized                     37.000    
+Salesman 1.ScheduledUtilization             .26200    
+System.NumberOut                            150.00    
+
+Beginning replication 9 of 10
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 9 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 8007.4282 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             60.969     (Insuf)    .00000     114.27        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           24.929     (Insuf)    .00000     205.80        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          158.73     (Insuf)    27.375     1094.1        150    
+Entity 1.TotalTime                          244.63     (Insuf)    34.427     1165.4        150    
+Counter2.Queue.WaitingTime                  29.611     (Insuf)    .00000     205.80         50    
+Counter1.Queue.WaitingTime                  21.952     (Insuf)    .00000     157.07         35    
+Counter 3.Queue.WaitingTime                 22.931     (Insuf)    .00000     179.29         65    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                4.5826     (Insuf)    .00000     9.0000     .00000    
+Salesman 3.NumberBusy                       .48859     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .48859     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .35578     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .35578     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .29773     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .29773     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .18490     (Insuf)    .00000     4.0000     .00000    
+Counter1.Queue.NumberInQueue                .09595     (Insuf)    .00000     2.0000     .00000    
+Counter 3.Queue.NumberInQueue               .18615     (Insuf)    .00000     3.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       292  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     65.000    
+Salesman 3.ScheduledUtilization             .48859    
+Salesman 2.NumberSeized                     50.000    
+Salesman 2.ScheduledUtilization             .35578    
+Salesman 1.NumberSeized                     35.000    
+Salesman 1.ScheduledUtilization             .29773    
+System.NumberOut                            150.00    
+
+Beginning replication 10 of 10
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                  Summary for Replication 10 of 10
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+Replication ended at time      : 9640.7776 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             64.137     (Insuf)    .00000     112.72        150    
+Entity 1.NVATime                            .00000     (Insuf)    .00000     .00000        150    
+Entity 1.WaitTime                           26.779     (Insuf)    .00000     228.40        150    
+Entity 1.TranTime                           .00000     (Insuf)    .00000     .00000        150    
+Entity 1.OtherTime                          162.96     (Insuf)    28.431     817.71        150    
+Entity 1.TotalTime                          253.88     (Insuf)    66.752     975.80        150    
+Counter2.Queue.WaitingTime                  15.236     (Insuf)    .00000     111.61         51    
+Counter1.Queue.WaitingTime                  13.364     (Insuf)    .00000     98.912         31    
+Counter 3.Queue.WaitingTime                 41.552     (Insuf)    .00000     228.40         68    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                3.9501     (Insuf)    .00000     9.0000     .00000    
+Salesman 3.NumberBusy                       .43578     (Insuf)    .00000     1.0000     .00000    
+Salesman 3.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 3.Utilization                      .43578     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberBusy                       .35081     (Insuf)    .00000     1.0000     .00000    
+Salesman 2.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 2.Utilization                      .35081     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberBusy                       .21131     (Insuf)    .00000     1.0000     .00000    
+Salesman 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Salesman 1.Utilization                      .21131     (Insuf)    .00000     1.0000     .00000    
+Counter2.Queue.NumberInQueue                .08060     (Insuf)    .00000     2.0000     .00000    
+Counter1.Queue.NumberInQueue                .04297     (Insuf)    .00000     2.0000     .00000    
+Counter 3.Queue.NumberInQueue               .29309     (Insuf)    .00000     5.0000     .00000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+Counter 1                                       306  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           150.00    
+Entity 1.NumberOut                          150.00    
+Salesman 3.NumberSeized                     68.000    
+Salesman 3.ScheduledUtilization             .43578    
+Salesman 2.NumberSeized                     51.000    
+Salesman 2.ScheduledUtilization             .35081    
+Salesman 1.NumberSeized                     31.000    
+Salesman 1.ScheduledUtilization             .21131    
+System.NumberOut                            150.00    
+
+
+                                      ARENA Simulation Results
+                                      iTech - License: STUDENT
+
+                                 Output Summary for 10 Replications
+
+Project: Unnamed Project                                             Run execution date : 9/18/2025
+Analyst: FATIHA                                                      Model revision date: 9/18/2025
+
+
+                                             OUTPUTS
+
+Identifier                                 Average    Half-width Minimum    Maximum # Replications
+___________________________________________________________________________________________________
+
+Entity 1.NumberIn                           150.00     .00000     150.00     150.00     10
+Entity 1.NumberOut                          150.00     .00000     150.00     150.00     10
+Salesman 3.NumberSeized                     61.900     5.7665     47.000     72.000     10
+Salesman 3.ScheduledUtilization             .41014     .04261     .30293     .48859     10
+Salesman 2.NumberSeized                     54.300     3.4560     48.000     60.000     10
+Salesman 2.ScheduledUtilization             .36274     .02302     .31218     .41169     10
+Salesman 1.NumberSeized                     33.800     3.7970     26.000     43.000     10
+Salesman 1.ScheduledUtilization             .24577     .03109     .18167     .30044     10
+System.NumberOut                            150.00     .00000     150.00     150.00     10
+
+Simulation run time: 0.07 minutes.
+Simulation run complete.
